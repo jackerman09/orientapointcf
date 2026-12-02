@@ -57,3 +57,26 @@ figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 6px; }
 .site-footer { background: var(--green-dark); color: #dfece4; padding: 24px 0; font-size: 0.9rem; }
 .site-footer p { margin: 4px 0; }
 .site-footer a { color: #fff; }
+
+/* additions */
+.brand { display: inline-flex; align-items: center; gap: 8px; }
+.small-hero { font-size: 0.9rem; color: var(--muted); margin-top: -4px; }
+h3 { color: var(--green-dark); margin: 28px 0 8px; }
+.callout {
+  font-size: 1.15rem; background: #fff; border-left: 5px solid var(--orange);
+  padding: 16px 20px; border-radius: 0 6px 6px 0; max-width: 760px;
+}
+.status { list-style: none; padding: 0; margin: 12px 0 0; max-width: 760px; }
+.status li { position: relative; padding: 0 0 18px 34px; }
+.status li::before {
+  content: ""; position: absolute; left: 0; top: 5px; width: 16px; height: 16px;
+  border-radius: 50%; border: 3px solid #9bb5a8; background: #fff;
+}
+.status li.done::before { background: var(--green); border-color: var(--green); }
+.status li.now::before { border-color: var(--orange); background: var(--orange); }
+.board { padding-left: 20px; margin: 0; }
+.help-list { padding-left: 22px; max-width: 760px; }
+.help-list li { margin-bottom: 10px; }
+.prose { max-width: 760px; }
+.prose h1 { color: var(--green-dark); margin-bottom: 4px; }
+.prose h2 { margin-top: 32px; }
