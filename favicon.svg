@@ -2,13 +2,15 @@
   <defs><clipPath id="r"><rect width="64" height="64" rx="14"/></clipPath></defs>
   <g clip-path="url(#r)">
     <rect width="64" height="64" fill="#2f6b4f"/>
-    <!-- land with a point reaching into the water -->
-    <path fill="#f6efe0" d="M0 0H64V13C58 13 54 15 52 21C50 29 52 37 47 44C43 50 35 54 30 52C26 50 29 46 34 43C39 39 40 31 38 26C36 21 28 19 20 20C12 21 6 22 0 22Z"/>
-    <!-- sailboat in the harbor -->
-    <path fill="#e8832a" d="M14 29V45H5Z"/>
-    <path fill="#fff" d="M15 29L23 45H15Z"/>
-    <path fill="#fff" d="M4 47H24L21 52H7Z"/>
-    <!-- waves -->
-    <path fill="none" stroke="#9fd0b8" stroke-width="2.4" stroke-linecap="round" d="M4 58C8 55 12 61 16 58S24 55 28 58M40 58C44 55 48 61 52 58S58 56 60 57"/>
+    <!-- sun -->
+    <circle cx="32" cy="34" r="19" fill="#e8832a"/>
+    <!-- sails and hull -->
+    <path fill="#fff" d="M30 11V38H16Z"/>
+    <path fill="#f6efe0" d="M34 18V38H49Z"/>
+    <path fill="#fff" d="M13 40H51L46 47H18Z"/>
+    <!-- water covers the lower sun -->
+    <path fill="#2f6b4f" d="M0 48H64V64H0Z"/>
+    <path fill="none" stroke="#9fd0b8" stroke-width="2.6" stroke-linecap="round" d="M5 52C10 48 15 56 20 52S30 48 35 52S45 56 50 52S57 49 59 51"/>
+    <path fill="none" stroke="#9fd0b8" stroke-width="2.6" stroke-linecap="round" d="M5 59C10 55 15 63 20 59S30 55 35 59S45 63 50 59S57 56 59 58"/>
   </g>
 </svg>
